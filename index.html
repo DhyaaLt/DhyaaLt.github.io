@@ -1,0 +1,1044 @@
+﻿<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Dhyaa El Din Latrech - Portfolio &amp; Yusr</title>
+  <style>
+    :root { --bg:#0b1020; --card:#121a30; --text:#eef2ff; --muted:#9fb0d6; --accent:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    header { position:sticky; top:0; backdrop-filter:blur(10px); background:rgba(11,16,32,.85); border-bottom:1px solid rgba(255,255,255,.08); padding:14px 24px; display:flex; gap:16px; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+    nav a { color:var(--text); text-decoration:none; margin-inline-start:14px; font-weight:600; }
+    nav a:hover { color:var(--accent); }
+    main { max-width:1050px; margin:32px auto; padding:0 20px; display:grid; gap:24px; }
+    section { background:var(--card); border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:24px; }
+    .links a { display:inline-block; margin:6px 10px 6px 0; padding:8px 14px; border-radius:10px; background:rgba(56,189,248,.14); color:var(--accent); text-decoration:none; }
+    .legacy-box { margin-top:16px; border-top:1px dashed rgba(255,255,255,.15); padding-top:16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>DhyaaLt Portfolio</strong>
+    <nav>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#yusr">Yusr App</a>
+      <a href="#accounts">Accounts</a>
+    </nav>
+  </header>
+  <main>
+    <section id="portfolio">
+      <h1>Portfolio &amp; Achievements</h1>
+      <div class="legacy-box">
+
+  <!-- Sticky Glass Navigation Bar -->
+  <header class="glass-nav fixed top-0 inset-x-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-400/20 to-cyan-400/20 border border-emerald-400/30 flex items-center justify-center font-mono text-sm font-bold text-emerald-300 group-hover:border-emerald-300/60 transition">
+          DL
+        </span>
+        <div class="leading-tight hidden sm:block">
+          <div class="text-sm font-semibold text-white tracking-tight">DhyaaLt</div>
+          <div class="text-[10px] text-slate-400 font-mono" data-i18n="navSubtitle">Cyber-Medical</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300" aria-label="Main navigation">
+        <a href="#home" class="hover:text-emerald-300 transition" data-i18n="navHome">Home</a>
+        <a href="#about" class="hover:text-emerald-300 transition" data-i18n="navAbout">About</a>
+        <a href="#skills" class="hover:text-emerald-300 transition" data-i18n="navSkills">Skills</a>
+        <a href="#projects" class="hover:text-emerald-300 transition" data-i18n="navProjects">Projects</a>
+        <a href="./yusr.html" class="hover:text-cyan-300 transition flex items-center gap-1">
+          <span data-i18n="navYusr">Yusr App</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+        </a>
+        <a href="#contact" class="hover:text-emerald-300 transition" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <button
+          id="langToggle"
+          type="button"
+          class="px-3 py-1.5 rounded-lg border border-slate-700/80 bg-slate-900/60 hover:border-emerald-400/40 text-xs font-medium text-slate-200 flex items-center gap-1.5 transition"
+          aria-label="Toggle Arabic or English language"
+        >
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span id="langLabel">العربية</span>
+        </button>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="md:hidden p-2 rounded-lg border border-slate-700/80 bg-slate-900/60 text-slate-200"
+          aria-label="Toggle navigation menu"
+        >
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-800/80 bg-navy-950/95 backdrop-blur-xl px-4 py-3 space-y-2 text-sm text-slate-300">
+      <a href="#home" class="block py-1.5 hover:text-emerald-300" data-i18n="navHome">Home</a>
+      <a href="#about" class="block py-1.5 hover:text-emerald-300" data-i18n="navAbout">About</a>
+      <a href="#skills" class="block py-1.5 hover:text-emerald-300" data-i18n="navSkills">Skills</a>
+      <a href="#projects" class="block py-1.5 hover:text-emerald-300" data-i18n="navProjects">Projects</a>
+      <a href="./yusr.html" class="block py-1.5 text-emerald-300 font-medium" data-i18n="navYusr">Yusr App</a>
+      <a href="#contact" class="block py-1.5 hover:text-emerald-300" data-i18n="navContact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="home" class="relative pt-32 pb-24 sm:pt-40 sm:pb-32 cyber-grid">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 text-emerald-300 text-xs font-medium mb-8">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 pulse-dot"></span>
+          <span data-i18n="heroBadge">Medicine · Cybersecurity · Desktop Engineering</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.08] mb-5">
+          <span class="gradient-text" data-i18n="heroName">Mohammed Dhyaa El Din Latrech</span>
+        </h1>
+
+        <p class="font-mono text-xs sm:text-sm text-cyan-300/90 tracking-wide mb-6" data-i18n="heroHandle">
+          @DhyaaLt
+        </p>
+
+        <p class="max-w-3xl mx-auto text-sm sm:text-lg font-medium text-slate-200 leading-relaxed mb-5" data-i18n="heroTagline">
+          First-Year Medical Student | Cybersecurity &amp; Networking Enthusiast | Desktop App Developer
+        </p>
+
+        <p class="max-w-2xl mx-auto text-sm sm:text-base text-slate-400 leading-relaxed mb-10" data-i18n="heroBio">
+          A driven first-year medical student combining a passion for medicine with cybersecurity, networking, and practical software development. Creator of the "Yusr" (يُسر) desktop Adhan application.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a
+            href="#projects"
+            class="btn-primary px-6 py-3 rounded-xl font-semibold text-sm inline-flex items-center gap-2 shadow-lg"
+          >
+            <i data-lucide="layers" class="w-4 h-4"></i>
+            <span data-i18n="ctaExplore">Explore My Work</span>
+          </a>
+
+          <a
+            href="./yusr.html"
+            class="px-6 py-3 rounded-xl border border-slate-700 bg-slate-900/70 hover:border-cyan-400/50 hover:bg-slate-800/80 text-white font-semibold text-sm inline-flex items-center gap-2 transition"
+          >
+            <i data-lucide="download" class="w-4 h-4 text-cyan-400"></i>
+            <span data-i18n="ctaYusr">Download Yusr App</span>
+          </a>
+        </div>
+
+        <!-- Subtle Metrics Row -->
+        <div class="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+          <div class="glass-card rounded-2xl p-5 text-start">
+            <div class="flex items-center justify-between mb-2">
+              <i data-lucide="stethoscope" class="w-4 h-4 text-emerald-400"></i>
+              <span class="font-mono text-[10px] text-slate-500 uppercase">Academic</span>
+            </div>
+            <div class="text-base font-bold text-white" data-i18n="metricMedTitle">General Medicine</div>
+            <div class="text-xs text-slate-400 mt-0.5" data-i18n="metricMedSub">First-Year Student · Medical Informatics</div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-5 text-start">
+            <div class="flex items-center justify-between mb-2">
+              <i data-lucide="shield-check" class="w-4 h-4 text-cyan-400"></i>
+              <span class="font-mono text-[10px] text-slate-500 uppercase">Security</span>
+            </div>
+            <div class="text-base font-bold text-white" data-i18n="metricSecTitle">Cyber &amp; Networking</div>
+            <div class="text-xs text-slate-400 mt-0.5" data-i18n="metricSecSub">Linux · Nmap · Ethical Hacking</div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-5 text-start">
+            <div class="flex items-center justify-between mb-2">
+              <i data-lucide="app-window" class="w-4 h-4 text-emerald-400"></i>
+              <span class="font-mono text-[10px] text-slate-500 uppercase">Software</span>
+            </div>
+            <div class="text-base font-bold text-white" data-i18n="metricDevTitle">Yusr (يُسر)</div>
+            <div class="text-xs text-slate-400 mt-0.5" data-i18n="metricDevSub">Desktop Adhan Utility · Adhan-dz</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="py-20 border-t border-slate-800/70">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5">
+            <div class="font-mono text-xs uppercase tracking-[0.2em] text-emerald-400 mb-3" data-i18n="aboutEyebrow">01 / Profile</div>
+            <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight leading-tight" data-i18n="aboutTitle">
+              Bridging Clinical Foundations with Systems &amp; Security
+            </h2>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4 text-sm sm:text-base text-slate-300 leading-relaxed">
+            <p data-i18n="aboutP1">
+              I am Mohammed Dhyaa El Din Latrech (DhyaaLt), a first-year General Medicine student with a deep interest in medical informatics, biomedical data analysis, cybersecurity, and practical desktop software engineering.
+            </p>
+            <p data-i18n="aboutP2">
+              I focus on building reliable, lightweight tools that solve real everyday needs — highlighted by Yusr (يُسر), an open-source desktop Adhan and prayer companion tailored for Algeria and global users with automatic GitHub releases.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Achievements, Interests & Skills -->
+    <section id="skills" class="py-20 border-t border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="mb-12 reveal">
+          <div class="font-mono text-xs uppercase tracking-[0.2em] text-cyan-400 mb-3" data-i18n="skillsEyebrow">02 / Disciplines</div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight" data-i18n="skillsTitle">
+            Achievements, Interests &amp; Skills
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Medicine -->
+          <article class="glass-card rounded-2xl p-6 sm:p-7 reveal flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-400/25 flex items-center justify-center mb-5">
+                <i data-lucide="heart-pulse" class="w-5 h-5 text-emerald-400"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2" data-i18n="skillMedTitle">Medicine</h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-5" data-i18n="skillMedDesc">
+                First-Year Medical Student (General Medicine), passionate about medical informatics and biomedical data analysis.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-emerald-300">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20">General Medicine</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20">Medical Informatics</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20">Biomedical Data</span>
+            </div>
+          </article>
+
+          <!-- Cybersecurity & Networking -->
+          <article class="glass-card rounded-2xl p-6 sm:p-7 reveal flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-400/25 flex items-center justify-center mb-5">
+                <i data-lucide="terminal" class="w-5 h-5 text-cyan-400"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2" data-i18n="skillSecTitle">Cybersecurity &amp; Networking</h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-5" data-i18n="skillSecDesc">
+                Ethical hacking, penetration testing, networking fundamentals, Linux environments, and security tooling including Nmap.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-cyan-300">
+              <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20">Ethical Hacking</span>
+              <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20">Penetration Testing</span>
+              <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20">Networking</span>
+              <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20">Linux &amp; Nmap</span>
+            </div>
+          </article>
+
+          <!-- Software Development -->
+          <article class="glass-card rounded-2xl p-6 sm:p-7 reveal flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-slate-200/10 border border-slate-400/25 flex items-center justify-center mb-5">
+                <i data-lucide="cpu" class="w-5 h-5 text-slate-100"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2" data-i18n="skillDevTitle">Software Development</h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-5" data-i18n="skillDevDesc">
+                Building practical desktop utilities (Yusr / Adhan-dz) and managing open-source repositories on GitHub.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-slate-200">
+              <span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700">Desktop Apps</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700">TypeScript</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700">Electron</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700">Open Source</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section (Highlighting Yusr) -->
+    <section id="projects" class="py-20 border-t border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <div class="font-mono text-xs uppercase tracking-[0.2em] text-emerald-400 mb-3" data-i18n="projEyebrow">03 / Featured Work</div>
+            <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight" data-i18n="projTitle">
+              Projects &amp; Open Source
+            </h2>
+          </div>
+          <a
+            href="https://github.com/DhyaaLt"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-xs font-mono text-cyan-300 hover:text-cyan-200 inline-flex items-center gap-1.5"
+          >
+            <span>github.com/DhyaaLt</span>
+            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- Flagship Project Card: Yusr (يُسر) -->
+        <div class="glass-card rounded-3xl p-6 sm:p-10 reveal relative overflow-hidden">
+          <div class="absolute -top-24 -end-24 w-72 h-72 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-24 -start-24 w-72 h-72 rounded-full bg-cyan-500/10 blur-3xl pointer-events-none"></div>
+
+          <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-5">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-400/25 text-emerald-300 text-xs font-mono">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                <span data-i18n="yusrFlagship">Flagship Desktop Application</span>
+              </div>
+
+              <h3 class="text-3xl sm:text-4xl font-bold text-white flex items-center gap-3 flex-wrap">
+                <span>Yusr</span>
+                <span class="font-arabic text-emerald-300 text-2xl sm:text-3xl">(يُسر)</span>
+              </h3>
+
+              <p class="text-sm sm:text-base text-slate-300 leading-relaxed" data-i18n="yusrCardDesc">
+                An accurate, lightweight Adhan (prayer times) desktop application built for Algeria (Adhan-dz) and beyond. Features reliable prayer scheduling, desktop notifications, clean minimal UI, and seamless automatic updates via GitHub Releases.
+              </p>
+
+              <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-300">
+                <span class="px-3 py-1 rounded-lg bg-slate-900/80 border border-slate-700/80">Electron</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-900/80 border border-slate-700/80">TypeScript</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-900/80 border border-slate-700/80">Windows x64</span>
+                <span class="px-3 py-1 rounded-lg bg-slate-900/80 border border-slate-700/80">Auto-Updates</span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href="./yusr.html"
+                  class="btn-primary px-5 py-2.5 rounded-xl font-semibold text-sm inline-flex items-center gap-2"
+                >
+                  <i data-lucide="download" class="w-4 h-4"></i>
+                  <span data-i18n="yusrVisitPage">Open Yusr Download Page</span>
+                </a>
+
+                <a
+                  href="https://github.com/DhyaaLt/Adhan-dz/releases"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-5 py-2.5 rounded-xl border border-slate-700 hover:border-cyan-400/50 bg-slate-900/60 text-slate-200 hover:text-white text-sm font-medium inline-flex items-center gap-2 transition"
+                >
+                  <i data-lucide="github" class="w-4 h-4"></i>
+                  <span data-i18n="yusrReleasesBtn">GitHub Releases</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Clean App Mockup Preview -->
+            <div class="lg:col-span-5">
+              <div class="rounded-2xl border border-slate-700/70 bg-navy-950/90 p-5 shadow-2xl">
+                <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-800">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                  </div>
+                  <span class="font-mono text-[10px] text-slate-400">Yusr · Adhan-dz</span>
+                </div>
+
+                <div class="rounded-xl border border-emerald-500/20 bg-gradient-to-br from-emerald-500/10 to-cyan-500/5 p-4 mb-3">
+                  <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+                    <span data-i18n="mockNext">Next Prayer</span>
+                    <span class="font-mono text-emerald-300">Constantine, DZ</span>
+                  </div>
+                  <div class="flex items-baseline justify-between">
+                    <span class="text-xl font-bold text-white" data-i18n="mockPrayer">Maghrib</span>
+                    <span class="font-mono text-2xl font-bold text-cyan-300 tabular-nums">17:42</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 text-center font-mono text-[11px]">
+                  <div class="rounded-lg bg-slate-900/90 border border-slate-800 py-2">
+                    <div class="text-slate-500">Fajr</div>
+                    <div class="text-slate-200 font-semibold mt-0.5">06:04</div>
+                  </div>
+                  <div class="rounded-lg bg-slate-900/90 border border-slate-800 py-2">
+                    <div class="text-slate-500">Dhuhr</div>
+                    <div class="text-slate-200 font-semibold mt-0.5">12:38</div>
+                  </div>
+                  <div class="rounded-lg bg-slate-900/90 border border-slate-800 py-2">
+                    <div class="text-slate-500">Isha</div>
+                    <div class="text-slate-200 font-semibold mt-0.5">19:08</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact & Official Social / Academic Links -->
+    <section id="contact" class="py-20 border-t border-slate-800/70">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 reveal">
+        <div class="text-center mb-12">
+          <div class="font-mono text-xs uppercase tracking-[0.2em] text-cyan-400 mb-3" data-i18n="contactEyebrow">04 / Connect</div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3" data-i18n="contactTitle">
+            Official Social &amp; Academic Profiles
+          </h2>
+          <p class="text-sm text-slate-400 max-w-xl mx-auto" data-i18n="contactSub">
+            Reach out for collaborations in medical informatics, cybersecurity research, or open-source desktop software.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <!-- LinkedIn -->
+          <a
+            href="https://www.linkedin.com/in/dhyaa-latrech-00ab3b455/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-card rounded-2xl p-6 flex items-center justify-between gap-3 group"
+          >
+            <div class="flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-400/25 flex items-center justify-center">
+                <i data-lucide="linkedin" class="w-5 h-5 text-cyan-400"></i>
+              </div>
+              <div>
+                <div class="text-sm font-bold text-white">LinkedIn</div>
+                <div class="text-xs text-slate-400 font-mono">dhyaa-latrech</div>
+              </div>
+            </div>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-emerald-300 transition"></i>
+          </a>
+
+          <!-- GitHub -->
+          <a
+            href="https://github.com/DhyaaLt"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-card rounded-2xl p-6 flex items-center justify-between gap-3 group"
+          >
+            <div class="flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-400/25 flex items-center justify-center">
+                <i data-lucide="github" class="w-5 h-5 text-emerald-400"></i>
+              </div>
+              <div>
+                <div class="text-sm font-bold text-white">GitHub</div>
+                <div class="text-xs text-slate-400 font-mono">@DhyaaLt</div>
+              </div>
+            </div>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-emerald-300 transition"></i>
+          </a>
+
+          <!-- ORCID -->
+          <a
+            href="https://orcid.org/my-orcid?orcid=0009-0005-3505-0731"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-card rounded-2xl p-6 flex items-center justify-between gap-3 group"
+          >
+            <div class="flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-400/25 flex items-center justify-center font-mono text-xs font-bold text-emerald-300">
+                iD
+              </div>
+              <div>
+                <div class="text-sm font-bold text-white">ORCID</div>
+                <div class="text-[11px] text-slate-400 font-mono">0009-0005-3505-0731</div>
+              </div>
+            </div>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-emerald-300 transition"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Copyright & Live Visitor Counter -->
+  <footer class="border-t border-slate-800/80 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-slate-400 text-center sm:text-start">
+        © <span id="yearNow">2026</span> <span class="text-slate-200 font-medium">Mohammed Dhyaa El Din Latrech</span>.
+        <span data-i18n="footerRights">All rights reserved.</span>
+      </p>
+
+      <!-- Live Visitor Counter Badge -->
+      <div
+        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-slate-700/80 bg-slate-900/75 text-xs text-slate-300 font-mono"
+        title="Live portfolio visitor counter"
+      >
+        <span class="w-2 h-2 rounded-full bg-emerald-400 pulse-dot"></span>
+        <span data-i18n="visitorLabel">Visitors:</span>
+        <span id="visitorCount" class="text-emerald-300 font-semibold tabular-nums">1</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    document.getElementById('yearNow').textContent = String(new Date().getFullYear());
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Bilingual EN (LTR) / AR (RTL) Dictionary
+    const I18N = {
+      en: {
+        langLabel: 'العربية',
+        navSubtitle: 'Cyber-Medical',
+        navHome: 'Home',
+        navAbout: 'About',
+        navSkills: 'Skills',
+        navProjects: 'Projects',
+        navYusr: 'Yusr App',
+        navContact: 'Contact',
+        heroBadge: 'Medicine · Cybersecurity · Desktop Engineering',
+        heroName: 'Mohammed Dhyaa El Din Latrech',
+        heroHandle: '@DhyaaLt',
+        heroTagline: 'First-Year Medical Student | Cybersecurity & Networking Enthusiast | Desktop App Developer',
+        heroBio: 'A driven first-year medical student combining a passion for medicine with cybersecurity, networking, and practical software development. Creator of the "Yusr" (يُسر) desktop Adhan application.',
+        ctaExplore: 'Explore My Work',
+        ctaYusr: 'Download Yusr App',
+        metricMedTitle: 'General Medicine',
+        metricMedSub: 'First-Year Student · Medical Informatics',
+        metricSecTitle: 'Cyber & Networking',
+        metricSecSub: 'Linux · Nmap · Ethical Hacking',
+        metricDevTitle: 'Yusr (يُسر)',
+        metricDevSub: 'Desktop Adhan Utility · Adhan-dz',
+        aboutEyebrow: '01 / Profile',
+        aboutTitle: 'Bridging Clinical Foundations with Systems & Security',
+        aboutP1: 'I am Mohammed Dhyaa El Din Latrech (DhyaaLt), a first-year General Medicine student with a deep interest in medical informatics, biomedical data analysis, cybersecurity, and practical desktop software engineering.',
+        aboutP2: 'I focus on building reliable, lightweight tools that solve real everyday needs — highlighted by Yusr (يُسر), an open-source desktop Adhan and prayer companion tailored for Algeria and global users with automatic GitHub releases.',
+        skillsEyebrow: '02 / Disciplines',
+        skillsTitle: 'Achievements, Interests & Skills',
+        skillMedTitle: 'Medicine',
+        skillMedDesc: 'First-Year Medical Student (General Medicine), passionate about medical informatics and biomedical data analysis.',
+        skillSecTitle: 'Cybersecurity & Networking',
+        skillSecDesc: 'Ethical hacking, penetration testing, networking fundamentals, Linux environments, and security tooling including Nmap.',
+        skillDevTitle: 'Software Development',
+        skillDevDesc: 'Building practical desktop utilities (Yusr / Adhan-dz) and managing open-source repositories on GitHub.',
+        projEyebrow: '03 / Featured Work',
+        projTitle: 'Projects & Open Source',
+        yusrFlagship: 'Flagship Desktop Application',
+        yusrCardDesc: 'An accurate, lightweight Adhan (prayer times) desktop application built for Algeria (Adhan-dz) and beyond. Features reliable prayer scheduling, desktop notifications, clean minimal UI, and seamless automatic updates via GitHub Releases.',
+        yusrVisitPage: 'Open Yusr Download Page',
+        yusrReleasesBtn: 'GitHub Releases',
+        mockNext: 'Next Prayer',
+        mockPrayer: 'Maghrib',
+        contactEyebrow: '04 / Connect',
+        contactTitle: 'Official Social & Academic Profiles',
+        contactSub: 'Reach out for collaborations in medical informatics, cybersecurity research, or open-source desktop software.',
+        footerRights: 'All rights reserved.',
+        visitorLabel: 'Visitors:',
+      },
+      ar: {
+        langLabel: 'English',
+        navSubtitle: 'طب · أمن سيبراني',
+        navHome: 'الرئيسية',
+        navAbout: 'نبذة',
+        navSkills: 'المهارات',
+        navProjects: 'المشاريع',
+        navYusr: 'تطبيق يُسر',
+        navContact: 'التواصل',
+        heroBadge: 'الطب · الأمن السيبراني · تطوير تطبيقات سطح المكتب',
+        heroName: 'محمد ضياء الدين لطرش',
+        heroHandle: '@DhyaaLt',
+        heroTagline: 'طالب طب سنة أولى | مهتم بالأمن السيبراني والشبكات | مطور تطبيقات سطح المكتب',
+        heroBio: 'طالب طب سنة أولى طموح يجمع بين شغفه بالطب والأمن السيبراني والشبكات وتطوير البرمجيات العملية. مطوّر تطبيق الأذان المكتبي "يُسر" (Yusr).',
+        ctaExplore: 'استكشف أعمالي',
+        ctaYusr: 'تحميل تطبيق يُسر',
+        metricMedTitle: 'الطب العام',
+        metricMedSub: 'طالب سنة أولى · المعلوماتية الطبية',
+        metricSecTitle: 'الأمن والشبكات',
+        metricSecSub: 'Linux · Nmap · الاختبار الأخلاقي',
+        metricDevTitle: 'يُسر (Yusr)',
+        metricDevSub: 'تطبيق الأذان المكتبي · Adhan-dz',
+        aboutEyebrow: '01 / نبذة شخصية',
+        aboutTitle: 'الجمع بين أسس الطب والأنظمة والأمن السيبراني',
+        aboutP1: 'أنا محمد ضياء الدين لطرش (DhyaaLt)، طالب سنة أولى طب عام، مهتم بالمعلوماتية الطبية وتحليل البيانات الحيوية والأمن السيبراني وتطوير تطبيقات سطح المكتب العملية.',
+        aboutP2: 'أركّز على بناء أدوات موثوقة وخفيفة الوزن تلبي احتياجات يومية حقيقية — وأبرزها تطبيق يُسر (Yusr / Adhan-dz)، رفيق الأذان ومواقيت الصلاة لسطح المكتب مع تحديثات تلقائية عبر GitHub.',
+        skillsEyebrow: '02 / المجالات',
+        skillsTitle: 'الإنجازات والاهتمامات والمهارات',
+        skillMedTitle: 'الطب',
+        skillMedDesc: 'طالب طب سنة أولى (الطب العام)، شغوف بالمعلوماتية الطبية وتحليل البيانات الطبية الحيوية.',
+        skillSecTitle: 'الأمن السيبراني والشبكات',
+        skillSecDesc: 'الاختراق الأخلاقي، اختبار الاختراق، أساسيات الشبكات، بيئات Linux وأدوات الأمن مثل Nmap.',
+        skillDevTitle: 'تطوير البرمجيات',
+        skillDevDesc: 'بناء أدوات سطح مكتب عملية (Yusr / Adhan-dz) وإدارة المستودعات مفتوحة المصدر على GitHub.',
+        projEyebrow: '03 / أبرز الأعمال',
+        projTitle: 'المشاريع والمصادر المفتوحة',
+        yusrFlagship: 'المشروع الرئيسي لسطح المكتب',
+        yusrCardDesc: 'تطبيق أذان ومواقيت صلاة دقيق وخفيف الوزن لسطح المكتب مصمم للجزائر (Adhan-dz). يوفّر إشعارات سطح المكتب، واجهة نظيفة وسلسة، وتحديثات تلقائية عبر إصدارات GitHub.',
+        yusrVisitPage: 'الانتقال لصفحة تحميل يُسر',
+        yusrReleasesBtn: 'إصدارات GitHub',
+        mockNext: 'الصلاة القادمة',
+        mockPrayer: 'المغرب',
+        contactEyebrow: '04 / التواصل',
+        contactTitle: 'الحسابات الرسمية والأكاديمية',
+        contactSub: 'يسعدني التواصل للتعاون في مجالات المعلوماتية الطبية، أبحاث الأمن السيبراني، أو تطبيقات سطح المكتب مفتوحة المصدر.',
+        footerRights: 'جميع الحقوق محفوظة.',
+        visitorLabel: 'الزوار:',
+      },
+    };
+
+    let currentLang = localStorage.getItem('dhyaa_portfolio_lang') || 'en';
+
+    function applyLang(lang) {
+      currentLang = lang;
+      localStorage.setItem('dhyaa_portfolio_lang', lang);
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      const dict = I18N[lang];
+      document.getElementById('langLabel').textContent = dict.langLabel;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    applyLang(currentLang);
+    document.getElementById('langToggle').addEventListener('click', () => {
+      applyLang(currentLang === 'en' ? 'ar' : 'en');
+    });
+
+    // Scroll Reveal Animations
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      },
+      { threshold: 0.12 },
+    );
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Live Visitor Counter
+    // NOTE: Uses CounterAPI (free public counter) with graceful localStorage fallback.
+    // To plug in Supabase/Firebase/custom backend later, replace the fetch URL below with your endpoint.
+    (async function initVisitorCounter() {
+      const counterEl = document.getElementById('visitorCount');
+      const STORAGE_KEY = 'dhyaa_portfolio_visits';
+      const SESSION_KEY = 'dhyaa_portfolio_session_counted';
+
+      const incrementLocal = () => {
+        const prev = Number(localStorage.getItem(STORAGE_KEY) || '0');
+        const next = sessionStorage.getItem(SESSION_KEY) ? Math.max(prev, 1) : prev + 1;
+        localStorage.setItem(STORAGE_KEY, String(next));
+        sessionStorage.setItem(SESSION_KEY, '1');
+        return next;
+      };
+
+      try {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 3500);
+        const res = await fetch('https://api.counterapi.dev/v1/dhyaalt-portfolio/visits/up', {
+          signal: controller.signal,
+        });
+        clearTimeout(timer);
+        if (!res.ok) throw new Error('Counter API unavailable');
+        const data = await res.json();
+        const count = typeof data.count === 'number' ? data.count : incrementLocal();
+        localStorage.setItem(STORAGE_KEY, String(count));
+        counterEl.textContent = count.toLocaleString();
+      } catch {
+        counterEl.textContent = incrementLocal().toLocaleString();
+      }
+    })();
+  </script>
+</div>
+    </section>
+    <section id="yusr">
+      <h2>Yusr App (Adhan-dz)</h2>
+      <p>Releases &amp; updates: <a href="https://github.com/DhyaaLt/Adhan-dz/releases" target="_blank" rel="noopener">GitHub Releases</a></p>
+      <div class="legacy-box">
+
+  <!-- Sticky Glass Navbar -->
+  <header class="glass-nav fixed top-0 inset-x-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="./index.html" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-400/20 to-cyan-400/20 border border-emerald-400/30 flex items-center justify-center font-mono text-sm font-bold text-emerald-300">
+          DL
+        </span>
+        <div class="leading-tight hidden sm:block">
+          <div class="text-sm font-semibold text-white">DhyaaLt</div>
+          <div class="text-[10px] text-slate-400 font-mono" data-i18n="backLabel">Portfolio</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
+        <a href="./index.html#home" class="hover:text-emerald-300 transition" data-i18n="navHome">Home</a>
+        <a href="./index.html#about" class="hover:text-emerald-300 transition" data-i18n="navAbout">About</a>
+        <a href="./index.html#skills" class="hover:text-emerald-300 transition" data-i18n="navSkills">Skills</a>
+        <a href="./index.html#projects" class="hover:text-emerald-300 transition" data-i18n="navProjects">Projects</a>
+        <a href="./yusr.html" class="text-emerald-300 font-semibold" data-i18n="navYusr">Yusr App</a>
+        <a href="./index.html#contact" class="hover:text-emerald-300 transition" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button
+          id="langToggle"
+          type="button"
+          class="px-3 py-1.5 rounded-lg border border-slate-700/80 bg-slate-900/60 hover:border-emerald-400/40 text-xs font-medium text-slate-200 flex items-center gap-1.5 transition"
+        >
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span id="langLabel">العربية</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 pt-28 pb-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+      <!-- Breadcrumb -->
+      <a href="./index.html" class="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-emerald-300 transition mb-8">
+        <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+        <span data-i18n="backHome">Back to Portfolio</span>
+      </a>
+
+      <!-- Hero / Showcase -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-20">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 text-emerald-300 text-xs font-mono">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span id="releaseBadge" data-i18n="loadingRelease">Fetching latest GitHub release...</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
+            <span class="gradient-text">Yusr</span>
+            <span class="font-arabic text-emerald-300 ms-2">(يُسر)</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl" data-i18n="yusrSubtitle">
+            A calm, lightweight desktop Adhan (prayer times) application built for Algeria (Adhan-dz). Designed for accurate daily schedules, unobtrusive desktop notifications, and automatic updates straight from GitHub Releases.
+          </p>
+
+          <!-- Download Action Controls -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a
+              id="primaryDownloadBtn"
+              href="https://github.com/DhyaaLt/Adhan-dz/releases"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary px-6 py-3.5 rounded-xl font-semibold text-sm inline-flex items-center gap-2 shadow-lg"
+            >
+              <i data-lucide="download" class="w-4 h-4"></i>
+              <span id="primaryDownloadLabel" data-i18n="downloadLatest">Download Latest Release</span>
+            </a>
+
+            <a
+              href="https://github.com/DhyaaLt/Adhan-dz/releases"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-5 py-3.5 rounded-xl border border-slate-700 bg-slate-900/70 hover:border-cyan-400/50 text-slate-200 hover:text-white text-sm font-medium inline-flex items-center gap-2 transition"
+            >
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span data-i18n="allReleases">All GitHub Releases</span>
+            </a>
+          </div>
+
+          <!-- Dynamic GitHub Release Metadata Box -->
+          <div id="releaseInfoBox" class="glass-card rounded-2xl p-4 sm:p-5 text-xs space-y-2 max-w-xl">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-slate-400 font-mono" data-i18n="latestMetaTitle">Latest Release Info</span>
+              <span id="releaseDate" class="font-mono text-slate-500">—</span>
+            </div>
+            <div id="releaseName" class="text-sm font-semibold text-white">Yusr · Adhan-dz</div>
+            <div id="releaseAssets" class="flex flex-wrap gap-2 pt-1"></div>
+          </div>
+        </div>
+
+        <!-- Clean Desktop App Mockup -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl border border-slate-700/70 bg-navy-950/95 p-6 shadow-2xl relative overflow-hidden">
+            <div class="absolute -top-20 -end-20 w-56 h-56 rounded-full bg-cyan-500/15 blur-3xl pointer-events-none"></div>
+
+            <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-800/90 relative">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              </div>
+              <span class="font-mono text-[11px] text-slate-400">Yusr Desktop · Algeria</span>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-500/25 bg-gradient-to-br from-emerald-500/12 to-cyan-500/8 p-5 mb-4 relative">
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span data-i18n="mockUpcoming">Upcoming Prayer</span>
+                <span class="font-mono text-emerald-300">Algiers · 16</span>
+              </div>
+              <div class="flex items-baseline justify-between mt-1">
+                <div class="text-2xl font-bold text-white" data-i18n="mockAsr">Asr</div>
+                <div class="font-mono text-3xl font-bold text-cyan-300 tabular-nums">15:34</div>
+              </div>
+              <div class="mt-3 h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                <div class="h-full w-2/3 rounded-full bg-gradient-to-r from-emerald-400 to-cyan-400"></div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5 font-mono text-xs relative">
+              <div class="rounded-xl bg-slate-900/90 border border-slate-800 px-3.5 py-2.5 flex justify-between">
+                <span class="text-slate-400">Fajr</span>
+                <span class="text-white font-semibold">06:18</span>
+              </div>
+              <div class="rounded-xl bg-slate-900/90 border border-slate-800 px-3.5 py-2.5 flex justify-between">
+                <span class="text-slate-400">Dhuhr</span>
+                <span class="text-white font-semibold">12:51</span>
+              </div>
+              <div class="rounded-xl bg-slate-900/90 border border-slate-800 px-3.5 py-2.5 flex justify-between">
+                <span class="text-slate-400">Maghrib</span>
+                <span class="text-white font-semibold">17:58</span>
+              </div>
+              <div class="rounded-xl bg-slate-900/90 border border-slate-800 px-3.5 py-2.5 flex justify-between">
+                <span class="text-slate-400">Isha</span>
+                <span class="text-white font-semibold">19:22</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Highlights -->
+      <section class="mb-16">
+        <div class="mb-8">
+          <div class="font-mono text-xs uppercase tracking-[0.2em] text-cyan-400 mb-2" data-i18n="featEyebrow">Core Features</div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white" data-i18n="featTitle">Designed for Daily Reliability</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="glass-card rounded-2xl p-6">
+            <i data-lucide="clock" class="w-5 h-5 text-emerald-400 mb-3"></i>
+            <h3 class="text-base font-bold text-white mb-1.5" data-i18n="f1Title">Accurate Prayer Times</h3>
+            <p class="text-xs text-slate-400 leading-relaxed" data-i18n="f1Desc">Offline astronomical calculations tuned for Algeria's 58 wilayas and global cities.</p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6">
+            <i data-lucide="bell" class="w-5 h-5 text-cyan-400 mb-3"></i>
+            <h3 class="text-base font-bold text-white mb-1.5" data-i18n="f2Title">Desktop Notifications</h3>
+            <p class="text-xs text-slate-400 leading-relaxed" data-i18n="f2Desc">Timely Adhan alerts, pre-prayer reminders, and clean unobtrusive notification banners.</p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6">
+            <i data-lucide="zap" class="w-5 h-5 text-emerald-400 mb-3"></i>
+            <h3 class="text-base font-bold text-white mb-1.5" data-i18n="f3Title">Lightweight Performance</h3>
+            <p class="text-xs text-slate-400 leading-relaxed" data-i18n="f3Desc">Runs smoothly in the background and system tray with minimal resource footprint.</p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6">
+            <i data-lucide="layout-dashboard" class="w-5 h-5 text-cyan-400 mb-3"></i>
+            <h3 class="text-base font-bold text-white mb-1.5" data-i18n="f4Title">Clean Modern UI</h3>
+            <p class="text-xs text-slate-400 leading-relaxed" data-i18n="f4Desc">Minimalist interface with clear Arabic RTL &amp; English LTR support and color themes.</p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 sm:col-span-2 lg:col-span-2">
+            <i data-lucide="refresh-cw" class="w-5 h-5 text-emerald-400 mb-3"></i>
+            <h3 class="text-base font-bold text-white mb-1.5" data-i18n="f5Title">Automatic Updates via GitHub</h3>
+            <p class="text-xs text-slate-400 leading-relaxed" data-i18n="f5Desc">Integrated update checks powered directly by GitHub Releases so you always receive improvements and fixes effortlessly.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-9">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-slate-400">
+        © <span id="yearNow">2026</span> <span class="text-slate-200 font-medium">Mohammed Dhyaa El Din Latrech</span> · Yusr (Adhan-dz)
+      </p>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-slate-700/80 bg-slate-900/75 text-xs text-slate-300 font-mono">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span data-i18n="visitorLabel">Visitors:</span>
+        <span id="visitorCount" class="text-emerald-300 font-semibold tabular-nums">1</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    document.getElementById('yearNow').textContent = String(new Date().getFullYear());
+
+    const RELEASES_PAGE = 'https://github.com/DhyaaLt/Adhan-dz/releases';
+    const LATEST_API = 'https://api.github.com/repos/DhyaaLt/Adhan-dz/releases/latest';
+
+    const I18N = {
+      en: {
+        langLabel: 'العربية',
+        backLabel: 'Portfolio',
+        navHome: 'Home',
+        navAbout: 'About',
+        navSkills: 'Skills',
+        navProjects: 'Projects',
+        navYusr: 'Yusr App',
+        navContact: 'Contact',
+        backHome: 'Back to Portfolio',
+        loadingRelease: 'Fetching latest GitHub release...',
+        yusrSubtitle: 'A calm, lightweight desktop Adhan (prayer times) application built for Algeria (Adhan-dz). Designed for accurate daily schedules, unobtrusive desktop notifications, and automatic updates straight from GitHub Releases.',
+        downloadLatest: 'Download Latest Release',
+        allReleases: 'All GitHub Releases',
+        latestMetaTitle: 'Latest Release Info',
+        mockUpcoming: 'Upcoming Prayer',
+        mockAsr: 'Asr',
+        featEyebrow: 'Core Features',
+        featTitle: 'Designed for Daily Reliability',
+        f1Title: 'Accurate Prayer Times',
+        f1Desc: "Offline astronomical calculations tuned for Algeria's 58 wilayas and global cities.",
+        f2Title: 'Desktop Notifications',
+        f2Desc: 'Timely Adhan alerts, pre-prayer reminders, and clean unobtrusive notification banners.',
+        f3Title: 'Lightweight Performance',
+        f3Desc: 'Runs smoothly in the background and system tray with minimal resource footprint.',
+        f4Title: 'Clean Modern UI',
+        f4Desc: 'Minimalist interface with clear Arabic RTL & English LTR support and color themes.',
+        f5Title: 'Automatic Updates via GitHub',
+        f5Desc: 'Integrated update checks powered directly by GitHub Releases so you always receive improvements and fixes effortlessly.',
+        visitorLabel: 'Visitors:',
+      },
+      ar: {
+        langLabel: 'English',
+        backLabel: 'الموقع الشخصي',
+        navHome: 'الرئيسية',
+        navAbout: 'نبذة',
+        navSkills: 'المهارات',
+        navProjects: 'المشاريع',
+        navYusr: 'تطبيق يُسر',
+        navContact: 'التواصل',
+        backHome: 'العودة إلى الصفحة الرئيسية',
+        loadingRelease: 'جاري جلب آخر إصدار من GitHub...',
+        yusrSubtitle: 'تطبيق أذان ومواقيت صلاة هادئ وخفيف الوزن لسطح المكتب مصمم للجزائر (Adhan-dz)، مع إشعارات غير مزعجة وتحديثات تلقائية مباشرة من إصدارات GitHub.',
+        downloadLatest: 'تحميل أحدث إصدار',
+        allReleases: 'جميع إصدارات GitHub',
+        latestMetaTitle: 'معلومات أحدث إصدار',
+        mockUpcoming: 'الصلاة القادمة',
+        mockAsr: 'العصر',
+        featEyebrow: 'المزايا الرئيسية',
+        featTitle: 'مصمم للموثوقية اليومية',
+        f1Title: 'مواقيت صلاة دقيقة',
+        f1Desc: 'حسابات فلكية دون إنترنت مضبوطة لـ 58 ولاية جزائرية والمدن العالمية.',
+        f2Title: 'إشعارات سطح المكتب',
+        f2Desc: 'تنبيهات أذان دقيقة وتذكيرات قبل الصلاة بواجهة هادئة.',
+        f3Title: 'أداء خفيف وسريع',
+        f3Desc: 'يعمل بسلاسة في الخلفية وشريط النظام بأقل استهلاك للموارد.',
+        f4Title: 'واجهة حديثة ونظيفة',
+        f4Desc: 'تصميم مبسط يدعم العربية RTL والإنجليزية LTR مع سمات لونية مريحة.',
+        f5Title: 'تحديثات تلقائية عبر GitHub',
+        f5Desc: 'فحص تلقائي للتحديثات مباشرة عبر GitHub Releases لتصلك التحسينات والإصلاحات بسهولة.',
+        visitorLabel: 'الزوار:',
+      },
+    };
+
+    let currentLang = localStorage.getItem('dhyaa_portfolio_lang') || 'en';
+    function applyLang(lang) {
+      currentLang = lang;
+      localStorage.setItem('dhyaa_portfolio_lang', lang);
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      const dict = I18N[lang];
+      document.getElementById('langLabel').textContent = dict.langLabel;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+    applyLang(currentLang);
+    document.getElementById('langToggle').addEventListener('click', () => {
+      applyLang(currentLang === 'en' ? 'ar' : 'en');
+    });
+
+    // Fetch latest release from GitHub API with graceful fallback
+    (async function fetchLatestRelease() {
+      const badge = document.getElementById('releaseBadge');
+      const nameEl = document.getElementById('releaseName');
+      const dateEl = document.getElementById('releaseDate');
+      const assetsEl = document.getElementById('releaseAssets');
+      const dlBtn = document.getElementById('primaryDownloadBtn');
+      const dlLabel = document.getElementById('primaryDownloadLabel');
+
+      try {
+        const res = await fetch(LATEST_API, { headers: { Accept: 'application/vnd.github+json' } });
+        if (!res.ok) throw new Error('GitHub API returned ' + res.status);
+        const rel = await res.json();
+
+        const tag = rel.tag_name || 'Latest';
+        badge.textContent = `Latest Release · ${tag}`;
+        nameEl.textContent = rel.name || `Yusr ${tag}`;
+        if (rel.published_at) {
+          dateEl.textContent = new Date(rel.published_at).toLocaleDateString();
+        }
+
+        const assets = Array.isArray(rel.assets) ? rel.assets : [];
+        const exeAsset = assets.find((a) => /\.exe$/i.test(a.name));
+        if (exeAsset && exeAsset.browser_download_url) {
+          dlBtn.href = exeAsset.browser_download_url;
+          dlLabel.textContent = `Download ${tag} (.exe)`;
+        } else if (rel.html_url) {
+          dlBtn.href = rel.html_url;
+          dlLabel.textContent = `View Release ${tag}`;
+        }
+
+        assetsEl.innerHTML = '';
+        assets.slice(0, 4).forEach((asset) => {
+          const link = document.createElement('a');
+          link.href = asset.browser_download_url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.className = 'px-2.5 py-1 rounded-lg border border-slate-700 bg-slate-900/90 hover:border-emerald-400/50 font-mono text-[11px] text-slate-200 transition';
+          const sizeMb = asset.size ? ` (${(asset.size / 1048576).toFixed(1)} MB)` : '';
+          link.textContent = `${asset.name}${sizeMb}`;
+          assetsEl.appendChild(link);
+        });
+      } catch {
+        badge.textContent = 'Official Releases on GitHub';
+        nameEl.textContent = 'View latest Yusr binaries on GitHub Releases';
+        dlBtn.href = RELEASES_PAGE;
+        const fallback = document.createElement('a');
+        fallback.href = RELEASES_PAGE;
+        fallback.target = '_blank';
+        fallback.rel = 'noopener noreferrer';
+        fallback.className = 'font-mono text-[11px] text-cyan-300 underline';
+        fallback.textContent = RELEASES_PAGE;
+        assetsEl.appendChild(fallback);
+      }
+    })();
+
+    // Live Visitor Counter (CounterAPI + localStorage fallback)
+    (async function initVisitorCounter() {
+      const counterEl = document.getElementById('visitorCount');
+      const STORAGE_KEY = 'dhyaa_portfolio_visits';
+      const SESSION_KEY = 'dhyaa_yusr_session_counted';
+
+      const fallbackCount = () => {
+        const prev = Number(localStorage.getItem(STORAGE_KEY) || '0');
+        const next = sessionStorage.getItem(SESSION_KEY) ? Math.max(prev, 1) : prev + 1;
+        localStorage.setItem(STORAGE_KEY, String(next));
+        sessionStorage.setItem(SESSION_KEY, '1');
+        return next;
+      };
+
+      try {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 3500);
+        const res = await fetch('https://api.counterapi.dev/v1/dhyaalt-portfolio/yusr-visits/up', {
+          signal: controller.signal,
+        });
+        clearTimeout(timer);
+        if (!res.ok) throw new Error('Counter API unavailable');
+        const data = await res.json();
+        const count = typeof data.count === 'number' ? data.count : fallbackCount();
+        counterEl.textContent = count.toLocaleString();
+      } catch {
+        counterEl.textContent = fallbackCount().toLocaleString();
+      }
+    })();
+  </script>
+</div>
+    </section>
+    <section id="accounts" class="links">
+      <h2>Official Accounts</h2>
+      <a href="https://www.linkedin.com/in/dhyaa-latrech-00ab3b455/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/DhyaaLt" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://orcid.org/my-orcid?orcid=0009-0005-3505-0731" target="_blank" rel="noopener">ORCID</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    </section>
+  </main>
+</body>
+</html>
